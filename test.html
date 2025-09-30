@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+        }
+        .border{
+            border-color: black;
+            border-style: groove;
+        }
+        .content{
+            background-color: aqua;
+            width: 250px;
+            height: auto;
+            text-align: justify;
+            padding: 10px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="border content" id="div1" style="order: 3;">
+            <h2>Ini Kotak 1</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores sapiente deserunt quod aliquam non facere
+                excepturi eius nostrum dolorem laborum debitis dolorum tenetur, accusamus laudantium eos harum earum,
+                consectetur fuga.</p>
+        </div>
+        <div class="border content" id="div2" style="order: 1;">
+            <h2>Ini Kotak 2</h2>
+            <P>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores sapiente deserunt quod aliquam non facere
+                excepturi eius nostrum dolorem laborum debitis dolorum tenetur, accusamus laudantium eos harum earum,
+                consectetur fuga.</P>
+        </div>
+        <div class="border content" id="div2" style="order: 2;">
+            <h2>Ini Kotak 3</h2>
+            <P>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores sapiente deserunt quod aliquam non facere
+                excepturi eius nostrum dolorem laborum debitis dolorum tenetur, accusamus laudantium eos harum earum,
+                consectetur fuga.</P>
+        </div>
+        
+    </div>
+</body>
+</html>
