@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: 150px auto 100px;
+            grid-template-rows: 100px 700px 100px;
+            grid-template-areas: 
+                "header header header"
+                "sidebar content content"
+                "footer footer footer";
+        }
+        .header {
+            background-color: aqua;
+            grid-area: header;
+        }
+        .content {
+            background-color: bisque;
+            grid-area: content;
+        }
+        .footer {
+            background-color: chocolate;
+            grid-area: footer;
+        }
+        .sidebar{
+            background-color: blue;
+            grid-area: sidebar;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            Selamat Datang di Web Diaz Belajar CSS layout
+        </div>
+        <div class="sidebar">
+            <ul>
+                <li>Beranda</li>
+                <li>Profile</li>
+                <li>Riwayat</li>
+                <li>Setting</li>
+            </ul>
+        </div>
+        <div class="content">
+            <h1>Diaz Abdi</h1>
+            <p>Saya seorang yang berminat di bidang web developer</p>
+            <p>Saat ini saya adalah freshgraduate Teknik Komputer dari kampus telkom university</p>
+        </div>
+        <div class="footer">
+            Develop with love n hate by Diaz Abdi
+        </div>
+    </div>
+</body>
+
+</html>
